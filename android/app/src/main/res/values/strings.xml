@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SAWAN – CUTIEE</string>
+    <string name="notification_channel_name">Cutiee Voice Listener</string>
+    <string name="notification_channel_desc">Persistent notification while Cutiee listens offline for the wake word Dalal.</string>
+</resources>

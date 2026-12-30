@@ -1,0 +1,36 @@
+# Dependencies & builds
+node_modules/
+dist/
+build/
+coverage/
+.gradle/
+.cxx/
+.externalNativeBuild/
+
+# Android / Gradle local config & generated binaries
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+captures/
+*.hprof
+.idea/
+*.iml
+
+# Signing keys & secrets (NEVER commit)
+*.jks
+*.keystore
+keystore.properties
+.env*
+!.env.example
+
+# Large downloaded Vosk Hindi model binary (keep README-MODEL.md)
+android/app/src/main/assets/model-hi/*
+!android/app/src/main/assets/model-hi/.gitkeep
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log

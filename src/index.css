@@ -1,0 +1,119 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #09070b;
+  --color-panel: #141019;
+  --color-panel-elevated: #1c1623;
+  --color-line: rgba(255, 255, 255, 0.08);
+  --color-pink-neon: #ff4fa3;
+  --color-pink-soft: #ff8bc2;
+  --font-display: "Outfit", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-body: "DM Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  background-color: #09070b;
+  color: #f4eef4;
+  font-family: var(--font-body);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background-color: #09070b;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-code {
+  font-family: var(--font-mono);
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 79, 163, 0.28);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 79, 163, 0.5);
+}
+
+/* Mascot keyframe animations (compositor-only transform/opacity) */
+@keyframes cutiee-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes cutiee-breathe {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(1.028); }
+}
+
+@keyframes cutiee-ear-twitch {
+  0%, 88%, 100% { transform: rotate(0deg); }
+  92% { transform: rotate(-7deg); }
+  96% { transform: rotate(4deg); }
+}
+
+@keyframes cutiee-tail-swish {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(10deg); }
+}
+
+@keyframes cutiee-bell-jiggle {
+  0%, 80%, 100% { transform: rotate(0deg); }
+  85% { transform: rotate(12deg); }
+  90% { transform: rotate(-10deg); }
+  95% { transform: rotate(5deg); }
+}
+
+@keyframes cutiee-blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95%, 97% { transform: scaleY(0.08); }
+}
+
+@keyframes cutiee-zzz {
+  0% { opacity: 0; transform: translate(0, 0) scale(0.7); }
+  30% { opacity: 1; }
+  100% { opacity: 0; transform: translate(16px, -30px) scale(1.15); }
+}
+
+@keyframes cutiee-speak-mouth {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1.15); }
+}
+
+@keyframes cutiee-wave-ring {
+  0% { opacity: 0.55; transform: scale(0.88); }
+  100% { opacity: 0; transform: scale(1.32); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .anim-float { animation: cutiee-float 4.2s ease-in-out infinite; }
+  .anim-breathe { animation: cutiee-breathe 3.8s ease-in-out infinite; transform-origin: center bottom; }
+  .anim-ear { animation: cutiee-ear-twitch 5.5s ease-in-out infinite; transform-origin: bottom center; }
+  .anim-tail { animation: cutiee-tail-swish 2.8s ease-in-out infinite; transform-origin: 35px 15px; }
+  .anim-bell { animation: cutiee-bell-jiggle 4.6s ease-in-out infinite; transform-origin: top center; }
+  .anim-blink { animation: cutiee-blink 4.8s ease-in-out infinite; transform-origin: center center; }
+  .anim-zzz-1 { animation: cutiee-zzz 2.8s ease-out infinite; }
+  .anim-zzz-2 { animation: cutiee-zzz 2.8s ease-out 0.9s infinite; }
+  .anim-zzz-3 { animation: cutiee-zzz 2.8s ease-out 1.8s infinite; }
+  .anim-speak { animation: cutiee-speak-mouth 0.24s ease-in-out infinite; transform-origin: center top; }
+  .anim-ring-1 { animation: cutiee-wave-ring 1.9s ease-out infinite; }
+  .anim-ring-2 { animation: cutiee-wave-ring 1.9s ease-out 0.65s infinite; }
+}

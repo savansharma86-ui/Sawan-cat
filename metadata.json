@@ -1,0 +1,6 @@
+{
+  "name": "SAWAN – CUTIEE v2.0",
+  "description": "Hindi/Hinglish voice assistant companion and complete Android Studio source suite with offline Vosk wake-word architecture for Dalal, Foreground Service, natural Indian female Hindi TTS, animated fluffy grey-white cat mascot, and strict action-safety guardrails.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
